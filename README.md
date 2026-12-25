@@ -59,6 +59,6 @@ All user data is stored locally on the device and encrypted to prioritise privac
 - Model training and optimisation
 - Object oriented design and architecture
 
-## Connect with me
+## Contact
 - GitHub: [@Parv-jarv](https://github.com/Parv-jarv)
 - Email: parviz.shovkatov21@outlook.com
