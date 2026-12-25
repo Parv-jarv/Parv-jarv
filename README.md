@@ -1,3 +1,7 @@
+# Hi, I'm Parviz 
+
+🎓 Third-year Computer Science student at the University of Brighton.
+
 I enjoy building projects, exploring new technologies, and expanding my knowledge of different programming concepts and languages.
 
 ## Projects
