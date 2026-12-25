@@ -50,4 +50,15 @@ All user data is stored locally on the device and encrypted to prioritise privac
 - Machine Learning
 - Web Development
 - Large Language Models
-- Software development 
+- Software development
+
+## Currently Learning
+- Transformer architecture
+- Large Language Models
+- Deep Learning
+- Model training and optimisation
+- Object oriented design and architecture
+
+## Connect with me
+- GitHub: [@Parv-jarv](https://github.com/Parv-jarv)
+- Email: parviz.shovkatov21@outlook.com
