@@ -21,3 +21,29 @@ All user data is stored locally on the device and encrypted to prioritise privac
 **Technologies:** React, JavaScript, Tailwind CSS, Vite
 
 [View Repository](https://github.com/Parv-jarv/Cognition)
+
+## Skills
+
+**Programming Languages**
+- Python
+- JavaScript
+- HTML & CSS
+- Java
+  
+
+**Frameworks & Libraries**
+- React
+- Tailwind CSS
+- PyTorch
+
+**Tools**
+- Git & GitHub
+- VS Code
+- Vite
+
+**Areas of Interest**
+- Artificial Intelligence
+- Machine Learning
+- Web Development
+- Large Language Models
+- Software development 
